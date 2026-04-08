@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "python",
+    "editor.fontSize": 14,
+    "editor.tabSize": 4,
+    "files.encoding": "utf8"
+}
